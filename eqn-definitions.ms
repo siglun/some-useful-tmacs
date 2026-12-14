@@ -14,7 +14,7 @@ sdefine any      %{type "operator" \[fa]}%
 sdefine some     %{type "operator" \[te]}%
 sdefine strictif %{type "operator" \[strictif]}%
 
-sdefine expl	 %{type "operator" vcenter size -2 \[u25B7]}%
+sdefine expl	 %{type "operator" vcenter \s-2\[u25B7]\s+2}%
 
 sdefine ulcorner %{\[ulcorner]}%
 sdefine urcorner %{\[urcorner]}%
