@@ -14,6 +14,8 @@ sdefine any      %{type "operator" \[fa]}%
 sdefine some     %{type "operator" \[te]}%
 sdefine strictif %{type "operator" \[strictif]}%
 
+sdefine expl % size -2   %{type "operator" "\[u25B7]"} %
+
 sdefine ulcorner %{\[ulcorner]}%
 sdefine urcorner %{\[urcorner]}%
 
